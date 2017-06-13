@@ -13,5 +13,5 @@ public function getLogDir() {
 <code>echo "php /var/www/html/bin/console cache:clear" > /tmp/cacheClear.sh</code><br>
 <code>echo "chown -R www-data:www-data /tmp/<NOM_PROJET>/cache/" >> /var/www/cacheClear.sh</code><br>
 <code>chmod +x /tmp/cacheClear.sh</code><br>
-<code>mv /tmp/cacheClear.sh /usr/local/bin/clearCache</code><br>
-Il suffit désormais de lancer la commande <code>clearCache</code> afin de vider la cache et rajouter les droits nécessaires aux fichiers de cache
+<code>mv /tmp/cacheClear.sh /usr/local/bin/cacheClear</code><br>
+Il suffit désormais de lancer la commande <code>cacheClear</code> afin de vider la cache et rajouter les droits nécessaires aux fichiers de cache
