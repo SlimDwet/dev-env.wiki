@@ -1,4 +1,5 @@
 **Définir les répertoires de caches et logs dans <code>/tmp</code> :**<br>
+Il est conseillé de redéfinir les répertoires de cache et log en ajoutant ces méthodes dans le fichier <code>/app/AppKernel.php</code>
 <pre>
 /**
  * Définition du répertoire de cache
