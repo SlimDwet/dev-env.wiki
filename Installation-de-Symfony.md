@@ -1,14 +1,22 @@
 **Définir les répertoires de caches et logs dans <code>/tmp</code> :**<br>
-<code>
-public function getCacheDir() {
-    return '/tmp/<NOM_PROJET>/cache/'.$this->getEnvironment();
+<pre>
+/**
+ * Définition du répertoire de cache
+ * @return string [PATH du répertoire de cache]
+ */
+public function getCacheDir(): string {
+    return '/tmp/#NOM_PROJET#/cache/'.$this->getEnvironment();
 }
-</code><br>
-<code>
-public function getLogDir() {
-    return '/tmp/<NOM_PROJET>/logs';
+</pre><br>
+<pre>
+/**
+ * Définition du répertoire de logs
+ * @return string [PATH du répertoire de logs]
+ */
+public function getLogDir(): string {
+    return '/tmp/#NOM_PROJET#/logs';
 }
-</code><br><br>
+</pre><br><br>
 **Pour vider la cache, lancer ces commandes dans le conteneur PHP :**<br>
 <code>echo "php /var/www/html/bin/console cache:clear" > /tmp/cacheClear.sh</code><br>
 <code>echo "chown -R www-data:www-data /tmp/<NOM_PROJET>/cache/" >> /tmp/cacheClear.sh</code><br>
